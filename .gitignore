@@ -1,0 +1,11 @@
+# Private keys must never be committed
+*.pem
+*.key
+*.crx
+
+# Local output
+*.log
+*.zip
+*.exe
+node_modules/
+.vscode/

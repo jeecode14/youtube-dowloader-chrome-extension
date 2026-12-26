@@ -1,0 +1,7 @@
+{
+  "name": "com.ytdownloader.host",
+  "description": "YT Downloader local helper",
+  "path": "run-host.bat",
+  "type": "stdio",
+  "allowed_origins": ["chrome-extension://__EXTENSION_ID__/"]
+}

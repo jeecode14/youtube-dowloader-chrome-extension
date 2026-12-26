@@ -1,0 +1,37 @@
+{
+  "valid": [
+    "https://www.youtube.com/watch?v=B8EJhKurar8",
+    "https://youtube.com/watch?v=B8EJhKurar8",
+    "https://m.youtube.com/watch?v=B8EJhKurar8&t=30s",
+    "https://www.youtube.com/watch?list=PL123&v=B8EJhKurar8&index=2",
+    "https://www.youtube.com/shorts/B8EJhKurar8",
+    "https://www.youtube.com/shorts/B8EJhKurar8/?feature=share",
+    "https://youtu.be/B8EJhKurar8?si=abc",
+    "https://WWW.YOUTUBE.COM/watch?v=B8EJhKurar8#x"
+  ],
+  "invalid": [
+    "", "not a url", "http://www.youtube.com/watch?v=B8EJhKurar8",
+    "https://youtube.com.evil.test/watch?v=B8EJhKurar8",
+    "https://evilyoutube.com/watch?v=B8EJhKurar8",
+    "https://evil.test/watch?v=B8EJhKurar8",
+    "https://www.youtube.com@evil.test/watch?v=B8EJhKurar8",
+    "https://user:pw@www.youtube.com/watch?v=B8EJhKurar8",
+    "https://www.youtube.com:8443/watch?v=B8EJhKurar8",
+    "https://www.youtube.com./watch?v=B8EJhKurar8",
+    "https://music.youtube.com/watch?v=B8EJhKurar8",
+    "https://www.youtube.com/", "https://www.youtube.com/watch",
+    "https://www.youtube.com/watch?v=short",
+    "https://www.youtube.com/watch?v=B8EJhKurar8X",
+    "https://www.youtube.com/watch?v=B8EJhKura%26x",
+    "https://www.youtube.com/watch?v=B8EJhKurar8&v=AAAAAAAAAAA",
+    "https://www.youtube.com/watch/../playlist?v=B8EJhKurar8",
+    "https://www.youtube.com/playlist?list=PL123",
+    "https://www.youtube.com/@channel",
+    "https://www.youtube.com/live/B8EJhKurar8",
+    "https://youtu.be/", "https://youtu.be/B8EJhKurar8/extra",
+    "https:\\\\www.youtube.com\\watch?v=B8EJhKurar8",
+    " https://www.youtube.com/watch?v=B8EJhKurar8",
+    "https://www.youtube.com/watch?v=B8EJhKurar8\n--exec calc",
+    "--exec=calc", "file:///C:/Windows/win.ini", "javascript:alert(1)"
+  ]
+}

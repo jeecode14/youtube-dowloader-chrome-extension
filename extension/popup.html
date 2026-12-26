@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>YT Downloader</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="icons/48.png" alt="" width="22" height="22">
+    <h1>YT Downloader</h1>
+  </header>
+
+  <main>
+    <section id="empty" hidden>
+      <p class="lead">No video on this page</p>
+      <p class="muted">Open a YouTube video or Short, then click this button again.</p>
+    </section>
+
+    <section id="video" hidden>
+      <div class="thumb"><img id="thumb" alt=""></div>
+      <h2 id="title"></h2>
+      <fieldset>
+        <legend>Quality</legend>
+        <label><input type="radio" name="quality" value="best"><span>Best / 4K</span></label>
+        <label><input type="radio" name="quality" value="1080p"><span>1080p</span></label>
+        <label><input type="radio" name="quality" value="720p"><span>720p</span></label>
+        <label><input type="radio" name="quality" value="mp3"><span>MP3</span></label>
+      </fieldset>
+      <button id="download" class="primary">Download</button>
+    </section>
+
+    <section id="job" hidden>
+      <div class="job-head">
+        <strong id="job-status" role="status"></strong>
+        <button id="dismiss" class="icon" aria-label="Dismiss" title="Dismiss">&times;</button>
+      </div>
+      <p id="job-title"></p>
+      <progress id="bar" max="100"></progress>
+      <p id="job-detail" class="muted"></p>
+      <div class="actions">
+        <button id="cancel">Cancel</button>
+        <button id="open">Open folder</button>
+        <button id="update">Update yt-dlp</button>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

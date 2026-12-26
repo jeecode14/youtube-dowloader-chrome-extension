@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "YT Downloader (Personal)",
+  "version": "1.0.0",
+  "description": "Saves YouTube videos you own or have permission to download, using yt-dlp on this PC.",
+  "minimum_chrome_version": "120",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvGycBH7Wz/rOuxjffPCf/q7shQ9Dff8m2hA6tarJ5XMfIZ9ZJ8e2HhziqME5xzY5xq02xpT9DYvqNnBm50YzeKWVPt3qTiVMx6t3RNiSOBwMhRN6WhWiHNDt5vA3ux0hBU4TFGceMUJVIQeRvKVxRantBLXsgaO15oW2WbHSmEvWVfdkcMiygEUlxASO06zCtkbfypJct5+y9WT6ZCVC061IQ9WdTuYRxNq9N5G4uBF8wT5KVBW1TiBlgoherFZk0l3cMNTWtTJPH5kf12W5DGbmYgGTEZsQV0Ve274C9LURr+XT0R//J54Dxg1VOSDutCM3zwh9blgCJMhIW1K1gQIDAQAB",
+  "permissions": [
+    "nativeMessaging",
+    "activeTab",
+    "storage"
+  ],
+  "background": {
+    "service_worker": "service-worker.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "YT Downloader",
+    "default_icon": {
+      "16": "icons/16.png",
+      "32": "icons/32.png",
+      "48": "icons/48.png",
+      "128": "icons/128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "content_security_policy": {
+    "extension_pages": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' https://i.ytimg.com"
+  }
+}
